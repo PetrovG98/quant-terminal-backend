@@ -1,0 +1,30 @@
+# Backend: AI Financial Terminal - Quant Engine (Cloud-optimized)
+# Uses torch CPU-only to reduce memory footprint on free tier
+
+# Core
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-dotenv==1.1.0
+
+# Data & Finance
+pandas==2.2.3
+numpy==1.26.4
+yfinance==0.2.54
+requests==2.32.3
+
+# Technical Analysis
+pandas-ta==0.3.14b1
+
+# NLP / Sentiment — CPU-only torch (saves ~1.5GB vs full torch)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0+cpu
+transformers==4.48.3
+nltk==3.9.1
+
+# WebSockets
+websockets==14.2
+
+# Utilities
+pydantic==2.11.3
+httpx==0.28.1
+apscheduler==3.11.0
